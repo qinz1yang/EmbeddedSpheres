@@ -6,7 +6,7 @@ This is an equivalent form of the Smale conjecture $\mathrm{Diff}(S^3)\simeq O(4
 
 ## Files
 
-- `embedded-spheres.tex`, `embedded-spheres.pdf`: *Contractibility of the space of embedded two-spheres in $\mathbb R^3$ via mean curvature flow*.
+- `embedded-spheres.tex`, `embedded-spheres.pdf`: *Contractibility of the space of embedded two-spheres in $`\mathbb R^3`$ via mean curvature flow*.
 
 ## Acknowledgements
 
